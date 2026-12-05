@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Kendrew Flor S. Arrabe 👋</h1>
 
-<p align="center"><b>Petroleum Engineering Student · Researcher · HSE & Production Operations Enthusiast</b></p>
+<p align="center"><b>Petroleum Engineering Student · Adamson University · HSE & Production Operations Enthusiast</b></p>
 
 <p align="center"><i>Grounded in petroleum engineering fundamentals, and curious about where AI takes them next.</i></p>
 
@@ -22,9 +22,9 @@ while (reservoir.pressure > abandonment_pressure) {
 }
 ```
 
-- 🎓 **Studying:** BS Petroleum Engineering, 3rd year
-- 🏛️ **Org:** Industry Relations Head @ SPE - Philippine Student Section · PRO External & Batch Representative @ SPE Adamson University Student Chapter
-- 📜 **Certs:** IWCF Level 1 · WOCRM · Safety Officer 2 (SO2)
+- 🎓 **Studying:** Bachelor of Science in Petroleum Engineering, 3rd year
+- 🏛️ **Org:** Industry Relations Head @ Society of Petroleum Engineers - Philippine Student Section · PRO External & Batch Representative @ SPE Adamson University Student Chapter
+- 📜 **Certs:** **IWCF Level 1** · **WOCRM** · **Safety Officer 2** (SO2)
 - 🏆 **IPFEST 2025 Finalist**
 - 📫 **Reach me:** [officialkendflor@outlook.com](mailto:officialkendflor@outlook.com) · [LinkedIn](https://www.linkedin.com/in/kendrew-flor-arrabe/)
 
@@ -33,7 +33,7 @@ while (reservoir.pressure > abandonment_pressure) {
 - 📈 **Tool:** [Standing-Katz Z-Factor Chart](https://github.com/KendrewFlor/standing-katz-z-factor): Interactive gas Z-factor correlation for reserves and Bg calculations
 - 🧪 **Research interests:** HSE in Petroleum Engineering · Gas Reserves Estimation · Production Operations and Facilities
 
-**Favorite areas:** Reservoir Simulation · PVT & Phase Behavior · Well Control · Process Simulation
+**Favorite areas:** Reservoir Simulation · HSE in PetE · Well Control · Process Simulation
 
 </td>
 <td width="80%" valign="middle" align="center">
