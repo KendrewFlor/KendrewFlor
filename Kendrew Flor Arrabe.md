@@ -10,7 +10,7 @@
 <tr>
 <td width="90%" valign="top">
 
-### ⛽ About Me
+### ⛽ About me (Kendrew Flor Arrabe)
 
 Petroleum Engineering student at **Adamson University**, focused on the technical side of the oil and gas industry.
 
