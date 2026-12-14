@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kendrew Flor S. Arrabe 👋</h1>
+<h1 align="center">Hi, I'm Kendrew Flor Arrabe 👋</h1>
 
 <p align="center"><b>Petroleum Engineering Student · Adamson University · HSE & Production Operations Enthusiast</b></p>
 
